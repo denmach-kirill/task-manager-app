@@ -1,0 +1,25 @@
+name: Dev Branch Pipeline
+
+on:
+  pull_request:
+    branches:
+      - dev
+
+jobs:
+  check-project:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show files
+        run: ls -R
+
+      - name: Check important files
+        run: |
+          test -f README.md
+          test -f frontend/index.html
+          test -f frontend/style.css
+          test -f frontend/script.js
+          test -f backend/app.js
