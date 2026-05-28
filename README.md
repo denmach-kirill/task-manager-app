@@ -19,3 +19,6 @@
 - PostgreSQL
 - Git, GitHub
 - Docker
+
+## Новое изменение
+Данная ветка создана для практической работы №2.2 и демонстрирует работу с pull request и GitHub Actions.
